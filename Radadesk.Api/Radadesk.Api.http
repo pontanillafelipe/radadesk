@@ -1,0 +1,6 @@
+@Radadesk.Api_HostAddress = http://localhost:5124
+
+GET {{Radadesk.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
